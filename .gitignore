@@ -1,0 +1,59 @@
+# =========================
+# KiCad Generated Files
+# =========================
+
+# Backup files
+*.bak
+*.kicad_sch-bak
+*-bak
+
+# Lock files
+*.lck
+
+# Cache / temp files
+fp-info-cache
+fp-lib-table
+sym-lib-table
+*.cache
+*.tmp
+
+# Autosave and recovery
+_autosave-*
+*.autosave
+
+# Plot / fabrication outputs
+*.gbr
+*.drl
+*.zip
+*.step
+*.stp
+*.svg
+*.pdf
+
+# Netlists and reports
+*.net
+*.xml
+*.csv
+*.rpt
+
+# Python cache (if scripts are used)
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# KiCad project local settings
+*.kicad_prl
+
+# Temporary folders
+temp/
+tmp/
+
+# Logs
+*.logHello, Welcome to Python Programming!
+File saved safely with pathlib.
